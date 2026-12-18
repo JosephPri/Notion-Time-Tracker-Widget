@@ -2,10 +2,10 @@
 Minimal interval chime to keep track of time while studying/working. It shows the current time and plays a soft sound at regular, clock-aligned intervals, styled to seamlessly fit into notion callout blocks and match notion's font. Works in both light and dark mode!
 <p align="center">
   <a href="https://josephpri.github.io/Notion-Time-Tracker-Widget">
-    <img src="dark.png" alt="Dark mode" width="45%" />
+    <img src="docs/dark.png" alt="Dark mode" width="45%" />
   </a>
   <a href="https://josephpri.github.io/Notion-Time-Tracker-Widget">
-    <img src="light.png" alt="Light mode" width="45%" />
+    <img src="docs/light.png" alt="Light mode" width="45%" />
   </a>
 </p>
 
@@ -23,7 +23,7 @@ Minimal interval chime to keep track of time while studying/working. It shows th
 2. paste the link `https://josephpri.github.io/Notion-Time-Tracker-Widget`, then hit enter
 
 > Note: Use system settings for appearance on desktop to match the theme style.
-> ![Setup Demo](settings.png)
+> ![Setup Demo](docs/settings.png)
 
 ## Using the Timer
 1. Pick how often to chime with **Every (min)**.
